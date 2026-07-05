@@ -1,0 +1,148 @@
+.main{
+    height:900px;
+    width:100%;
+    background-color:blue;
+    animation: sky 5s linear infinite alternate;
+}
+@keyframes sky{
+    from{
+        time:0s;
+        background-color:blue;
+    }
+    to{
+        time: infinite;
+        background-color:lightblue;
+    }
+}
+.sun{
+    height:100px;
+    width:100px;
+    border-radius:50%;
+    position:absolute;
+    left:50%;
+    animation:sun 8s infinite;
+    z-index: 1;
+}
+
+@keyframes sun{
+
+    0%{
+        bottom:-100px;
+        background:radial-gradient(circle,red,orange);
+    }
+
+    50%{
+        bottom: 350px;
+        background:radial-gradient(circle,yellow,orange);
+    }
+
+    100%{
+        bottom:-100px;
+        background:radial-gradient(circle,orange,red);
+    }
+}
+.mountains{
+    position:absolute;
+    bottom:0;
+    width:100%;
+}
+
+.mountain{
+    position:absolute;
+    bottom:0;
+    width:0;
+    height:0;
+    z-index: 1;
+}
+
+.m1{
+    left:0;
+    border-left:300px solid transparent;
+    border-right:300px solid transparent;
+    border-bottom:350px solid #4d6b50;
+    float:left;
+}
+
+.m2{
+    left:250px;
+    height: 50px;;
+    border-left:200px solid transparent;
+    border-right:200px solid transparent;
+    border-bottom:300px solid #3e5a42;
+}
+
+.m3{
+    left:600px;
+    border-left:300px solid transparent;
+    border-right:300px solid transparent;
+    border-bottom:350px solid #56735b;
+}
+.cloud{
+    position:absolute;
+
+    width:200px;
+    height:60px;
+
+    background:white;
+    border-radius:50px;
+
+    animation:cloudRight 20s linear infinite;
+}
+
+.puff{
+    position:absolute;
+    background:white;
+    border-radius:50%;
+}
+
+.puff1{
+    width:80px;
+    height:80px;
+    left:15px;
+    top:-35px;
+}
+
+.puff2{
+    width:100px;
+    height:100px;
+    left:60px;
+    top:-55px;
+}
+
+.puff3{
+    width:80px;
+    height:80px;
+    left:125px;
+    top:-30px;
+}
+
+.cloud1{
+    top:80px;
+}
+
+/* Movement */
+@keyframes cloudRight{
+
+    from{
+        left:-250px;
+    }
+
+    to{
+        left:100%;
+    }
+}
+.cloud2{
+    top:180px;
+    animation:cloudLeft 30s linear infinite;
+}
+
+@keyframes cloudLeft{
+
+    from{
+        left:100%;
+    }
+
+    to{
+        left:-250px;
+    }
+}
